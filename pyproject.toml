@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dotcolors"
-version = "1.0"
-description = "An easy to use, dot-notation color library for Python"
+version = "1.1.0"
+description = "A tiny, easy to use, dot-notation color library for Python"
 readme = "README.md"
 authors = [
 	{ name = "Suitne7" }
