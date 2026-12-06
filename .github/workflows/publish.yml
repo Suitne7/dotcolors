@@ -11,10 +11,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Configure Git for SHA-256
+        run: |
+          git config --global init.defaultObjectFormat sha256
+
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          ref: ${{ github.ref_name }} # Forces Git to fetch by ref name instead of raw commit SHA
 
       - name: Set up Python
         uses: actions/setup-python@v5
